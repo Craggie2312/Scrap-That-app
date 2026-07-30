@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Scrap That — Standalone Browser Test</title>
+<link rel="stylesheet" href="test-harness.css">
+<link rel="stylesheet" href="ui/style.css">
+</head>
+<body>
+<div class="test-shell">
+  <aside class="test-panel">
+    <div class="brand"><img src="ui/scrap-that-logo.png"><div><strong>SCRAP THAT</strong><span>STANDALONE TEST</span></div></div>
+    <p class="intro">Browser-only simulator. The FiveM resource in the other folder is not modified.</p>
+    <div class="test-group"><label>TEST ROLE</label><div class="role-grid"><button data-test-role="customer">Customer</button><button data-test-role="employee">Employee</button><button data-test-role="manager">Manager</button><button data-test-role="boss">Boss</button></div></div>
+    <div class="test-group"><label>SIMULATION</label><label class="check"><input id="test-mechanic" type="checkbox"> Mechanic pricing</label><label class="select-label">Theme<select id="test-theme"><option value="dark">Dark</option><option value="light">Light</option></select></label></div>
+    <div class="test-group actions"><button id="test-refresh">Refresh state</button><button id="test-reset">Reset demo data</button><button id="test-help">What is simulated?</button></div>
+    <div class="status"><span id="test-role">customer</span><small id="test-state">Loading…</small></div>
+    <div class="notes"><strong>What to test</strong><span>Customer: add materials, reorder, out-of-stock, notifications and delivery notes.</span><span>Staff: accept → en route → delivered → payment collected.</span><span>Boss: prices, stock, delivery rules, restock, finance and audit.</span></div>
+  </aside>
+  <main class="phone-stage"><div class="phone-frame"><div id="root"></div></div></main>
+</div>
+<script src="ui/test-harness.js"></script>
+<script src="ui/app.js"></script>
+</body>
+</html>
